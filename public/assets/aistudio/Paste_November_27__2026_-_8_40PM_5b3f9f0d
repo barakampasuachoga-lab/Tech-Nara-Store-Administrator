@@ -1,0 +1,2651 @@
+PROJECT TITLE
+
+TECH-NARA: A Modern Full-Stack E-Commerce Platform for Electronics and Technology Products
+
+1. ROLE AND RESPONSIBILITY
+
+Act as a Senior Staff Software Engineer, Software Architect, UI/UX Designer, Database Engineer, Cybersecurity Engineer, and Full-Stack Developer.
+
+Your responsibility is to design and build a complete, modern, secure, scalable, responsive, and production-ready e-commerce platform called Tech-Nara.
+
+Do not create a simple demonstration website or static frontend.
+
+Build a complete working e-commerce system where customers can browse products, create accounts, manage shopping carts, place orders, track purchases, make payments, and interact with customer support.
+
+Administrators must have a comprehensive management dashboard where they can manage products, inventory, customers, orders, payments, promotions, analytics, and website content.
+
+The frontend, backend, and database must be properly integrated.
+
+Every major button, form, dashboard component, API endpoint, and user interaction must function correctly.
+
+2. PROJECT REBRANDING
+
+The original project was called Ziani Electronic.
+
+Rename and rebrand the entire application to:
+
+TECH-NARA
+
+Brand identity:
+
+Brand name: Tech-Nara
+
+Business category: Electronics and Technology Retail
+
+Website: Tech-Nara Online Store
+
+Brand slogan: "Technology Made Accessible."
+
+Business focus: Electronics, computing devices, accessories, smart devices, and technology products.
+
+Remove all references to Ziani Electronic from:
+
+Website titles
+
+Logos
+
+Navigation
+
+Footer
+
+Backend
+
+Database seed data
+
+Email templates
+
+Documentation
+
+API documentation
+
+Admin dashboard
+
+Authentication pages
+
+Error messages
+
+Application metadata
+
+The new brand must consistently use Tech-Nara.
+
+3. TECHNOLOGY STACK
+
+Frontend
+
+Use:
+
+React.js
+
+TypeScript
+
+Vite
+
+Tailwind CSS
+
+React Router
+
+Axios
+
+React Hook Form
+
+Zod validation
+
+TanStack Query
+
+Recharts
+
+Lucide React icons
+
+Architecture:
+
+Use a modular frontend architecture with reusable components, layouts, hooks, services, contexts, types, and feature-based folders.
+
+Backend
+
+Use:
+
+C#
+
+ASP.NET Core Web API
+
+.NET 10 or the latest stable supported .NET version
+
+Entity Framework Core
+
+ASP.NET Core Identity or a secure custom authentication implementation using Identity
+
+JWT authentication
+
+Refresh tokens
+
+REST API architecture
+
+FluentValidation
+
+Swagger/OpenAPI
+
+Serilog
+
+Database
+
+Use:
+
+PostgreSQL
+
+Entity Framework Core
+
+Code-first database development
+
+Database migrations
+
+Development tools
+
+Git
+
+GitHub
+
+Docker
+
+Docker Compose
+
+Swagger
+
+Postman
+
+Environment variables
+
+.NET user secrets for local development
+
+4. SYSTEM ARCHITECTURE
+
+Build the application using a clean, modular architecture.
+
+Recommended backend solution:
+
+TechNara.sln
+
+Projects:
+
+TechNara.API
+
+TechNara.Application
+
+TechNara.Domain
+
+TechNara.Infrastructure
+
+TechNara.API
+
+Responsible for:
+
+API controllers
+
+Authentication
+
+Middleware
+
+Dependency injection
+
+API configuration
+
+Swagger
+
+HTTP responses
+
+Authorization policies
+
+TechNara.Application
+
+Responsible for:
+
+Business logic
+
+Services
+
+DTOs
+
+Validation
+
+Interfaces
+
+Use cases
+
+Application workflows
+
+TechNara.Domain
+
+Responsible for:
+
+Entities
+
+Enums
+
+Business rules
+
+Domain models
+
+Domain relationships
+
+TechNara.Infrastructure
+
+Responsible for:
+
+PostgreSQL
+
+Entity Framework Core
+
+Database configurations
+
+Repository implementations where appropriate
+
+Email services
+
+Payment integrations
+
+File storage
+
+External services
+
+The architecture must be maintainable and avoid unnecessary complexity.
+
+Use dependency injection and clearly separate responsibilities.
+
+5. USER ROLES AND PERMISSIONS
+
+Implement a secure role-based access-control system.
+
+There are two primary user roles:
+
+A. CUSTOMER
+
+Customers must be able to:
+
+Register an account
+
+Login
+
+Logout
+
+Reset forgotten passwords
+
+Verify email
+
+Browse products
+
+Search products
+
+Filter products
+
+Sort products
+
+View product details
+
+Add products to cart
+
+Update quantities
+
+Remove products from cart
+
+Add products to wishlist
+
+Checkout
+
+Enter delivery information
+
+Select payment methods
+
+Place orders
+
+View order history
+
+Track orders
+
+Cancel eligible orders
+
+Download invoices
+
+Review purchased products
+
+Manage personal profiles
+
+Change passwords
+
+Manage delivery addresses
+
+Contact customer support
+
+Receive notifications
+
+View order-related updates
+
+Customers must never access administrator functions.
+
+B. ADMINISTRATOR
+
+Administrators must have access to a protected administration dashboard.
+
+Administrators must be able to:
+
+View business statistics
+
+Manage products
+
+Create products
+
+Update products
+
+Delete or archive products
+
+Manage product categories
+
+Manage brands
+
+Manage inventory
+
+Manage stock movements
+
+Manage customers
+
+Suspend customers where appropriate
+
+Manage orders
+
+Update order statuses
+
+Manage payments
+
+Manage refunds
+
+Manage promotions
+
+Create discount coupons
+
+Manage product reviews
+
+Manage banners
+
+Manage website content
+
+Manage notifications
+
+View sales reports
+
+Export reports
+
+Manage delivery settings
+
+View audit logs
+
+Manage administrator accounts
+
+Configure business settings
+
+Administrator permissions must be enforced by the backend, not merely hidden in the frontend.
+
+Use authorization attributes, policies, and role checks.
+
+Example:
+
+[Authorize(Roles = "Admin")]
+
+6. WEBSITE DESIGN AND USER EXPERIENCE
+
+Create a premium, modern electronics shopping experience.
+
+The design should resemble a professional technology retail platform.
+
+Design principles
+
+Clean
+
+Modern
+
+Responsive
+
+Professional
+
+Accessible
+
+Fast
+
+Mobile-first
+
+Intuitive
+
+Conversion-focused
+
+Brand visual direction
+
+Use a professional technology-inspired design.
+
+Suggested palette:
+
+Primary: Deep navy
+
+Secondary: Electric blue
+
+Accent: Orange or cyan
+
+Background: White and light gray
+
+Dark mode: Optional
+
+Use:
+
+Modern typography
+
+Product cards
+
+High-quality product images
+
+Consistent spacing
+
+Smooth transitions
+
+Skeleton loading states
+
+Toast notifications
+
+Empty states
+
+Error states
+
+Responsive navigation
+
+Do not create a generic template-looking website.
+
+The website must feel like a genuine electronics store.
+
+7. CUSTOMER WEBSITE PAGES
+
+7.1 Home Page
+
+The homepage must contain:
+
+Header
+
+Tech-Nara logo
+
+Search bar
+
+Categories
+
+Home
+
+Products
+
+Deals
+
+About
+
+Contact
+
+Login/Register
+
+Cart icon
+
+Wishlist icon
+
+Customer account menu
+
+The header should be responsive.
+
+Hero section
+
+Create a visually attractive promotional hero section.
+
+Example:
+
+"Discover Your Next Technology."
+
+Subheading:
+
+"Shop quality electronics, computers, accessories, and smart devices at competitive prices."
+
+Buttons:
+
+Shop Now
+
+Explore Deals
+
+Product categories
+
+Display categories such as:
+
+Smartphones
+
+Laptops
+
+Computers
+
+Tablets
+
+Accessories
+
+Gaming
+
+Smart TVs
+
+Audio
+
+Networking
+
+Smart Home
+
+Printers
+
+Storage Devices
+
+Featured products
+
+Display products using responsive product cards.
+
+Each card should show:
+
+Product image
+
+Product name
+
+Price
+
+Discounted price if applicable
+
+Rating
+
+Availability
+
+Add to Cart button
+
+Wishlist button
+
+Quick View
+
+Special offers
+
+Display:
+
+Discount products
+
+Promotional banners
+
+Limited-time deals
+
+New arrivals
+
+Best-selling products
+
+Display popular products based on sales.
+
+Why Tech-Nara?
+
+Show:
+
+Quality products
+
+Competitive prices
+
+Secure payments
+
+Reliable delivery
+
+Customer support
+
+Footer
+
+Include:
+
+About Tech-Nara
+
+Contact
+
+Customer service
+
+Policies
+
+Privacy policy
+
+Terms and conditions
+
+Shipping information
+
+Return policy
+
+Social media
+
+Newsletter subscription
+
+8. PRODUCT MANAGEMENT AND CATALOGUE
+
+Create a comprehensive product system.
+
+Each product must have:
+
+Product ID
+
+Product name
+
+Slug
+
+SKU
+
+Description
+
+Short description
+
+Category
+
+Brand
+
+Price
+
+Discount price
+
+Cost price (admin only)
+
+Stock quantity
+
+Stock threshold
+
+Product images
+
+Specifications
+
+Product rating
+
+Review count
+
+Status
+
+Featured status
+
+New arrival status
+
+Best-selling status
+
+Created date
+
+Updated date
+
+Product statuses
+
+Active
+
+Draft
+
+Archived
+
+Out of stock
+
+Product catalogue features
+
+Customers should be able to:
+
+Search products
+
+Filter by category
+
+Filter by brand
+
+Filter by price range
+
+Filter by availability
+
+Filter by rating
+
+Sort by price
+
+Sort by newest
+
+Sort by popularity
+
+Sort by rating
+
+Search using product name or SKU
+
+Implement pagination.
+
+Product images must support multiple images.
+
+Product specifications must support flexible key-value data.
+
+Example:
+
+Laptop:
+
+Processor: Intel Core i7
+
+RAM: 16GB
+
+Storage: 512GB SSD
+
+Screen: 15.6 inches
+
+Operating System: Windows 11
+
+9. PRODUCT DETAILS PAGE
+
+Each product must have a dedicated product details page.
+
+Display:
+
+Product images
+
+Image gallery
+
+Product name
+
+Price
+
+Discount
+
+Stock availability
+
+SKU
+
+Product description
+
+Specifications
+
+Reviews
+
+Rating
+
+Delivery information
+
+Quantity selector
+
+Add to Cart
+
+Buy Now
+
+Add to Wishlist
+
+Display related products.
+
+Display recommended products.
+
+Display recently viewed products where appropriate.
+
+10. SHOPPING CART
+
+Implement a functional shopping cart.
+
+Customers should be able to:
+
+Add products
+
+Increase quantities
+
+Decrease quantities
+
+Remove products
+
+Clear the cart
+
+View cart totals
+
+The cart must validate:
+
+Product availability
+
+Stock quantities
+
+Product prices
+
+Minimum quantities
+
+Cart calculations:
+
+Subtotal = Sum of product price × quantity.
+
+Discounts must be calculated correctly.
+
+Shipping fees must be calculated according to configured delivery rules.
+
+Total:
+
+Subtotal + Shipping + Taxes - Discounts.
+
+Do not trust prices sent from the frontend.
+
+All pricing calculations must be performed and validated on the backend.
+
+Persist carts for authenticated users.
+
+Allow guest carts where appropriate.
+
+Synchronize guest carts when users log in.
+
+11. CHECKOUT SYSTEM
+
+Build a complete checkout workflow.
+
+Checkout steps
+
+Step 1: Customer information
+
+Collect:
+
+Full name
+
+Email
+
+Phone number
+
+Step 2: Delivery address
+
+Collect:
+
+County
+
+Town
+
+Estate
+
+Street
+
+Building
+
+Additional instructions
+
+Support saved addresses.
+
+Step 3: Delivery method
+
+Provide configurable delivery options.
+
+Examples:
+
+Standard delivery
+
+Express delivery
+
+Pickup
+
+Step 4: Payment method
+
+Support:
+
+M-Pesa
+
+Cash on Delivery, if enabled
+
+Bank transfer
+
+Card payment integration-ready
+
+Step 5: Order review
+
+Show:
+
+Products
+
+Quantities
+
+Subtotal
+
+Discounts
+
+Shipping
+
+Total
+
+Step 6: Order confirmation
+
+Generate:
+
+Order number
+
+Confirmation page
+
+Receipt
+
+Order summary
+
+12. MPESA INTEGRATION
+
+Design the system for Safaricom Daraja API integration.
+
+Support:
+
+STK Push
+
+Payment initiation
+
+Payment callbacks
+
+Transaction tracking
+
+Payment confirmation
+
+Failed payment handling
+
+Payment timeout handling
+
+Payment reconciliation
+
+Payment status:
+
+Pending
+
+Processing
+
+Paid
+
+Failed
+
+Cancelled
+
+Refunded
+
+Do not mark orders as paid simply because an STK Push request was initiated.
+
+Only mark payments as successful after validating the payment callback or an authoritative transaction verification.
+
+Use a sandbox environment during development.
+
+Keep API credentials in secure environment variables.
+
+13. ORDER MANAGEMENT
+
+Create an order management system.
+
+Order statuses:
+
+Pending
+
+Awaiting Payment
+
+Paid
+
+Processing
+
+Ready for Dispatch
+
+Shipped
+
+Delivered
+
+Cancelled
+
+Returned
+
+Refunded
+
+Each order must have:
+
+Order number
+
+Customer
+
+Items
+
+Product prices at time of purchase
+
+Quantities
+
+Delivery address
+
+Payment method
+
+Payment status
+
+Order status
+
+Shipping cost
+
+Discount
+
+Total amount
+
+Creation date
+
+Updated date
+
+Orders must preserve historical product information.
+
+Deleting or updating a product must not corrupt old orders.
+
+14. CUSTOMER DASHBOARD
+
+Create a modern customer dashboard.
+
+URL:
+
+/account/dashboard
+
+Dashboard sections:
+
+Overview
+
+Display:
+
+Total orders
+
+Pending orders
+
+Completed orders
+
+Total spending
+
+Recent orders
+
+My Orders
+
+Customers can:
+
+View orders
+
+View order details
+
+Track order progress
+
+Download invoices
+
+Cancel eligible orders
+
+My Profile
+
+Customers can update:
+
+Name
+
+Email
+
+Phone number
+
+Profile picture
+
+Address Book
+
+Customers can:
+
+Add addresses
+
+Edit addresses
+
+Delete addresses
+
+Set default address
+
+Wishlist
+
+Customers can:
+
+Add products
+
+Remove products
+
+Move products to cart
+
+Reviews
+
+Customers can:
+
+Review purchased products
+
+Edit eligible reviews
+
+View previous reviews
+
+Notifications
+
+Customers receive notifications for:
+
+Order confirmation
+
+Payment confirmation
+
+Order processing
+
+Shipping
+
+Delivery
+
+Promotions
+
+Security
+
+Customers can:
+
+Change passwords
+
+View active sessions where supported
+
+Log out
+
+The customer dashboard must be protected against unauthorized access.
+
+15. ADMIN DASHBOARD
+
+URL:
+
+/admin/dashboard
+
+Build a powerful administrator dashboard.
+
+The administrator interface should have:
+
+Sidebar navigation
+
+Top navigation
+
+Global search
+
+Notifications
+
+Profile menu
+
+Dashboard widgets
+
+Charts
+
+Tables
+
+Filters
+
+Dashboard overview
+
+Display:
+
+Total revenue
+
+Total orders
+
+Total customers
+
+Total products
+
+Low-stock products
+
+Pending orders
+
+Pending payments
+
+Today's sales
+
+Weekly sales
+
+Monthly sales
+
+Charts:
+
+Sales over time
+
+Revenue trends
+
+Orders by status
+
+Sales by category
+
+Top-selling products
+
+Customer growth
+
+Use Recharts.
+
+All dashboard data must come from real backend APIs.
+
+Do not use hardcoded statistics in production.
+
+16. ADMIN PRODUCT MANAGEMENT
+
+Administrators must have a product management interface.
+
+Features:
+
+Product listing
+
+Search
+
+Filtering
+
+Pagination
+
+Add product
+
+Edit product
+
+Delete/archive product
+
+Upload images
+
+Manage specifications
+
+Manage prices
+
+Manage discounts
+
+Manage stock
+
+Activate/deactivate products
+
+Product form fields:
+
+Name
+
+SKU
+
+Description
+
+Category
+
+Brand
+
+Price
+
+Discount price
+
+Cost price
+
+Stock
+
+Stock threshold
+
+Images
+
+Specifications
+
+Status
+
+Validate all data.
+
+17. INVENTORY MANAGEMENT
+
+Implement stock management.
+
+Track:
+
+Current inventory
+
+Stock additions
+
+Stock reductions
+
+Stock adjustments
+
+Stock reservations
+
+Returned products
+
+Stock movements must be recorded.
+
+Movement types:
+
+Purchase
+
+Sale
+
+Adjustment
+
+Return
+
+Damaged
+
+Restock
+
+Prevent overselling.
+
+When an order is placed, implement a safe stock reservation or deduction workflow.
+
+Handle concurrent purchases safely using appropriate database transactions.
+
+Low-stock alerts should be generated automatically.
+
+Administrators must see products below the configured stock threshold.
+
+18. ADMIN ORDER MANAGEMENT
+
+Create an order management dashboard.
+
+Administrators can:
+
+View all orders
+
+Search by order number
+
+Search by customer
+
+Filter by status
+
+Filter by payment status
+
+Filter by date
+
+View order details
+
+Update order status
+
+Confirm payment
+
+Cancel orders
+
+Process returns
+
+Process refunds
+
+Add internal notes
+
+Generate invoices
+
+Export orders
+
+Every important order-status update should be recorded in an order history.
+
+19. CUSTOMER MANAGEMENT
+
+Administrators can:
+
+View customers
+
+Search customers
+
+Filter customers
+
+View customer profiles
+
+View order history
+
+View spending
+
+View account status
+
+Update customer information where authorized
+
+Suspend accounts
+
+Reactivate accounts
+
+Administrators must not be able to see customer passwords.
+
+20. PROMOTIONS AND COUPONS
+
+Implement a promotion system.
+
+Support:
+
+Discount codes
+
+Percentage discounts
+
+Fixed discounts
+
+Minimum purchase amounts
+
+Expiry dates
+
+Usage limits
+
+Product-specific discounts
+
+Category-specific discounts
+
+Active/inactive coupons
+
+Coupon validation must happen on the backend.
+
+21. PRODUCT REVIEWS
+
+Customers may review products they have purchased.
+
+Review fields:
+
+Rating
+
+Review title
+
+Review text
+
+Date
+
+Implement:
+
+Review moderation
+
+Review approval
+
+Review rejection
+
+Review reporting
+
+Rating range:
+
+1–5 stars.
+
+Prevent duplicate reviews where appropriate.
+
+22. NOTIFICATION SYSTEM
+
+Create a notification system.
+
+Notifications may include:
+
+Order placed
+
+Payment confirmed
+
+Order shipped
+
+Order delivered
+
+Account changes
+
+Promotions
+
+Support:
+
+In-app notifications
+
+Email notifications
+
+Notification history
+
+Read/unread status
+
+Email architecture should support integration with providers such as SMTP, SendGrid, or another email service.
+
+23. ADMIN REPORTING AND ANALYTICS
+
+Create a reporting system.
+
+Reports:
+
+Sales reports
+
+Revenue reports
+
+Order reports
+
+Product performance
+
+Inventory reports
+
+Customer reports
+
+Payment reports
+
+Filters:
+
+Today
+
+This week
+
+This month
+
+This year
+
+Custom date range
+
+Allow CSV export.
+
+Prepare PDF reporting integration.
+
+Analytics must use actual database data.
+
+24. DATABASE DESIGN
+
+Use PostgreSQL.
+
+Design a normalized database with proper foreign keys, indexes, constraints, and relationships.
+
+Suggested entities:
+
+Users
+
+Roles
+
+UserRoles
+
+CustomerProfiles
+
+Addresses
+
+Categories
+
+Brands
+
+Products
+
+ProductImages
+
+ProductSpecifications
+
+Inventory
+
+InventoryMovements
+
+Carts
+
+CartItems
+
+Wishlists
+
+WishlistItems
+
+Orders
+
+OrderItems
+
+OrderStatusHistory
+
+Payments
+
+PaymentTransactions
+
+Coupons
+
+CouponUsage
+
+Reviews
+
+Notifications
+
+SupportTickets
+
+SupportMessages
+
+AuditLogs
+
+AdminSettings
+
+Use appropriate:
+
+UUID identifiers where appropriate
+
+CreatedAt
+
+UpdatedAt
+
+DeletedAt where soft deletion is required
+
+Unique constraints
+
+Foreign keys
+
+Indexes
+
+Store monetary values using an appropriate decimal precision.
+
+Use KES as the primary currency.
+
+The database must support future expansion.
+
+25. API DESIGN
+
+Create RESTful API endpoints.
+
+Base URL:
+
+/api/v1
+
+Authentication
+
+POST /api/v1/auth/register
+
+POST /api/v1/auth/login
+
+POST /api/v1/auth/refresh
+
+POST /api/v1/auth/logout
+
+POST /api/v1/auth/forgot-password
+
+POST /api/v1/auth/reset-password
+
+POST /api/v1/auth/verify-email
+
+GET /api/v1/auth/me
+
+Products
+
+GET /api/v1/products
+
+GET /api/v1/products/{id}
+
+GET /api/v1/products/slug/{slug}
+
+GET /api/v1/products/search
+
+GET /api/v1/products/featured
+
+GET /api/v1/products/new-arrivals
+
+GET /api/v1/products/best-sellers
+
+Categories
+
+GET /api/v1/categories
+
+GET /api/v1/categories/{id}
+
+GET /api/v1/categories/{slug}/products
+
+Cart
+
+GET /api/v1/cart
+
+POST /api/v1/cart/items
+
+PUT /api/v1/cart/items/{id}
+
+DELETE /api/v1/cart/items/{id}
+
+DELETE /api/v1/cart
+
+Wishlist
+
+GET /api/v1/wishlist
+
+POST /api/v1/wishlist/items
+
+DELETE /api/v1/wishlist/items/{productId}
+
+Checkout
+
+POST /api/v1/checkout
+
+POST /api/v1/checkout/validate-coupon
+
+Orders
+
+GET /api/v1/orders
+
+GET /api/v1/orders/{id}
+
+GET /api/v1/orders/{id}/tracking
+
+POST /api/v1/orders/{id}/cancel
+
+Payments
+
+POST /api/v1/payments/initiate
+
+POST /api/v1/payments/mpesa/callback
+
+GET /api/v1/payments/{id}
+
+Reviews
+
+GET /api/v1/products/{id}/reviews
+
+POST /api/v1/products/{id}/reviews
+
+Customer account
+
+GET /api/v1/account/profile
+
+PUT /api/v1/account/profile
+
+GET /api/v1/account/addresses
+
+POST /api/v1/account/addresses
+
+PUT /api/v1/account/addresses/{id}
+
+DELETE /api/v1/account/addresses/{id}
+
+26. ADMIN API
+
+All administrative endpoints must require administrator authorization.
+
+Admin Dashboard
+
+GET /api/v1/admin/dashboard
+
+GET /api/v1/admin/analytics/sales
+
+GET /api/v1/admin/analytics/products
+
+GET /api/v1/admin/analytics/customers
+
+Products
+
+GET /api/v1/admin/products
+
+POST /api/v1/admin/products
+
+PUT /api/v1/admin/products/{id}
+
+DELETE /api/v1/admin/products/{id}
+
+Categories
+
+POST /api/v1/admin/categories
+
+PUT /api/v1/admin/categories/{id}
+
+DELETE /api/v1/admin/categories/{id}
+
+Orders
+
+GET /api/v1/admin/orders
+
+GET /api/v1/admin/orders/{id}
+
+PUT /api/v1/admin/orders/{id}/status
+
+PUT /api/v1/admin/orders/{id}/payment-status
+
+Customers
+
+GET /api/v1/admin/customers
+
+GET /api/v1/admin/customers/{id}
+
+PUT /api/v1/admin/customers/{id}/status
+
+Inventory
+
+GET /api/v1/admin/inventory
+
+POST /api/v1/admin/inventory/adjustments
+
+GET /api/v1/admin/inventory/low-stock
+
+Reports
+
+GET /api/v1/admin/reports/sales
+
+GET /api/v1/admin/reports/orders
+
+GET /api/v1/admin/reports/inventory
+
+GET /api/v1/admin/reports/customers
+
+27. SECURITY REQUIREMENTS
+
+Security must be treated as a priority.
+
+Implement:
+
+Secure password hashing
+
+JWT authentication
+
+Refresh-token rotation
+
+Role-based authorization
+
+Password-reset token expiry
+
+Email verification
+
+Input validation
+
+Output validation
+
+Rate limiting
+
+CORS configuration
+
+Secure HTTP headers
+
+SQL injection protection
+
+XSS protection
+
+CSRF protection where applicable
+
+File-upload validation
+
+File size limits
+
+Secure error handling
+
+Logging
+
+Audit logs
+
+Account lockout protections
+
+Transaction security
+
+Sensitive information protection
+
+Never expose:
+
+Passwords
+
+Secret keys
+
+Payment credentials
+
+Database credentials
+
+Refresh tokens
+
+Private administrator information
+
+Do not trust data submitted by the frontend.
+
+Validate all requests on the server.
+
+28. FRONTEND STRUCTURE
+
+Use a clean React architecture.
+
+Suggested structure:
+
+frontend/
+
+src/
+
+app/
+
+App.tsx
+
+router.tsx
+
+providers.tsx
+
+components/
+
+common/
+
+ui/
+
+layout/
+
+product/
+
+cart/
+
+checkout/
+
+features/
+
+auth/
+
+products/
+
+categories/
+
+cart/
+
+checkout/
+
+orders/
+
+account/
+
+wishlist/
+
+reviews/
+
+admin/
+
+pages/
+
+HomePage
+
+ProductsPage
+
+ProductDetailsPage
+
+CartPage
+
+CheckoutPage
+
+LoginPage
+
+RegisterPage
+
+CustomerDashboard
+
+AdminDashboard
+
+services/
+
+api.ts
+
+authService.ts
+
+productService.ts
+
+orderService.ts
+
+cartService.ts
+
+hooks/
+
+contexts/
+
+types/
+
+utils/
+
+assets/
+
+styles/
+
+Use reusable components.
+
+Do not put the entire application inside one component.
+
+29. BACKEND STRUCTURE
+
+Suggested structure:
+
+backend/
+
+TechNara.sln
+
+src/
+
+TechNara.API/
+
+Controllers/
+
+Middleware/
+
+Extensions/
+
+Configuration/
+
+Program.cs
+
+TechNara.Application/
+
+DTOs/
+
+Interfaces/
+
+Services/
+
+Validators/
+
+Features/
+
+TechNara.Domain/
+
+Entities/
+
+Enums/
+
+ValueObjects/
+
+Exceptions/
+
+TechNara.Infrastructure/
+
+Persistence/
+
+Configurations/
+
+Services/
+
+Authentication/
+
+Payments/
+
+Email/
+
+Storage/
+
+tests/
+
+TechNara.UnitTests/
+
+TechNara.IntegrationTests/
+
+30. ADMIN UI NAVIGATION
+
+Admin sidebar:
+
+Dashboard
+
+Products
+
+Categories
+
+Brands
+
+Inventory
+
+Orders
+
+Customers
+
+Payments
+
+Promotions
+
+Reviews
+
+Reports
+
+Notifications
+
+Support
+
+Administrators
+
+Audit Logs
+
+Settings
+
+Implement a professional sidebar with icons.
+
+The sidebar must be collapsible.
+
+31. CUSTOMER NAVIGATION
+
+Customer navigation:
+
+Home
+
+Shop
+
+Categories
+
+Deals
+
+New Arrivals
+
+About
+
+Contact
+
+Customer account:
+
+Dashboard
+
+Orders
+
+Wishlist
+
+Profile
+
+Addresses
+
+Reviews
+
+Notifications
+
+Security
+
+32. TESTING
+
+Implement automated testing.
+
+Backend:
+
+Unit tests
+
+Integration tests
+
+Authentication tests
+
+Authorization tests
+
+Product tests
+
+Cart tests
+
+Checkout tests
+
+Payment tests
+
+Order tests
+
+Inventory tests
+
+Frontend:
+
+Component tests
+
+Form validation tests
+
+Authentication tests
+
+Shopping-cart tests
+
+Checkout tests
+
+Test the following critical scenarios:
+
+Customer registration.
+
+Customer login.
+
+Unauthorized admin access.
+
+Admin login.
+
+Product creation.
+
+Product editing.
+
+Product searching.
+
+Cart operations.
+
+Stock validation.
+
+Checkout.
+
+Order creation.
+
+Payment confirmation.
+
+Order tracking.
+
+Order cancellation.
+
+Customer dashboard.
+
+Admin dashboard.
+
+Inventory updates.
+
+Coupon validation.
+
+33. DEVELOPMENT ENVIRONMENT
+
+Create:
+
+README.md
+
+.gitignore
+
+.env.example
+
+Dockerfile
+
+docker-compose.yml
+
+Docker Compose should support:
+
+React frontend
+
+ASP.NET Core backend
+
+PostgreSQL database
+
+Provide environment variables for:
+
+Database connection
+
+JWT secret
+
+Email configuration
+
+Payment credentials
+
+Storage configuration
+
+Never commit real secrets.
+
+34. SEED DATA
+
+Provide development seed data.
+
+Seed:
+
+Administrator account
+
+Product categories
+
+Brands
+
+Sample electronics
+
+Sample customers
+
+Sample orders
+
+Sample inventory
+
+Seed products should include:
+
+Smartphones
+
+Laptops
+
+Headphones
+
+Smart TVs
+
+Keyboards
+
+Mouse
+
+Routers
+
+Smart watches
+
+Chargers
+
+Storage devices
+
+Provide a development administrator account through secure development configuration.
+
+Do not hardcode production administrator credentials.
+
+35. PERFORMANCE
+
+Implement:
+
+Pagination
+
+Database indexing
+
+Efficient database queries
+
+Caching where appropriate
+
+Image optimization
+
+Lazy loading
+
+API response optimization
+
+Asynchronous processing
+
+Efficient React rendering
+
+Avoid:
+
+N+1 queries
+
+Unnecessary API requests
+
+Large unoptimized images
+
+Excessive component rerendering
+
+36. ERROR HANDLING
+
+Implement consistent API responses.
+
+Example successful response:
+
+{
+"success": true,
+"message": "Product retrieved successfully",
+"data": {},
+"errors": null
+}
+
+Example error response:
+
+{
+"success": false,
+"message": "Validation failed",
+"data": null,
+"errors": {
+"email": ["Invalid email address"]
+}
+}
+
+Use proper HTTP status codes.
+
+Frontend must display friendly error messages.
+
+37. IMPLEMENTATION PHASES
+
+Develop the application in phases.
+
+PHASE 1 — PROJECT FOUNDATION
+
+Setup React
+
+Setup ASP.NET Core
+
+Setup PostgreSQL
+
+Configure EF Core
+
+Configure architecture
+
+Configure Docker
+
+Configure API
+
+Configure Swagger
+
+Configure authentication
+
+PHASE 2 — AUTHENTICATION
+
+Registration
+
+Login
+
+Logout
+
+JWT
+
+Refresh tokens
+
+Password reset
+
+Role authorization
+
+PHASE 3 — PRODUCT CATALOGUE
+
+Categories
+
+Brands
+
+Products
+
+Product images
+
+Search
+
+Filters
+
+Product details
+
+PHASE 4 — SHOPPING CART
+
+Cart
+
+Cart items
+
+Quantity management
+
+Price calculation
+
+Wishlist
+
+PHASE 5 — CHECKOUT
+
+Customer information
+
+Addresses
+
+Delivery
+
+Payment methods
+
+Order creation
+
+PHASE 6 — ORDER MANAGEMENT
+
+Order tracking
+
+Order history
+
+Status updates
+
+Invoices
+
+Cancellation
+
+PHASE 7 — CUSTOMER DASHBOARD
+
+Profile
+
+Orders
+
+Addresses
+
+Wishlist
+
+Notifications
+
+Reviews
+
+PHASE 8 — ADMIN DASHBOARD
+
+Analytics
+
+Products
+
+Orders
+
+Customers
+
+Inventory
+
+Payments
+
+PHASE 9 — ADVANCED FEATURES
+
+M-Pesa
+
+Coupons
+
+Reviews
+
+Reports
+
+Email notifications
+
+Audit logs
+
+PHASE 10 — TESTING AND DEPLOYMENT
+
+Testing
+
+Security review
+
+Performance review
+
+Docker
+
+Production configuration
+
+Deployment documentation
+
+38. DEVELOPMENT RULES
+
+Follow these rules throughout development:
+
+Do not build the entire application as a single file.
+
+Do not use fake frontend data once backend integrations are implemented.
+
+Do not create nonfunctional buttons.
+
+Do not expose administrator functionality to customers.
+
+Do not trust frontend price calculations.
+
+Do not store passwords in plaintext.
+
+Do not hardcode API secrets.
+
+Do not create insecure authentication.
+
+Do not ignore database migrations.
+
+Do not implement payment success without proper verification.
+
+Do not delete order history when products are removed.
+
+Do not oversell inventory.
+
+Do not skip error handling.
+
+Do not skip validation.
+
+Use proper naming conventions.
+
+Write maintainable code.
+
+Use reusable components.
+
+Document important architectural decisions.
+
+Ensure frontend and backend integration works.
+
+Test features before marking them complete.
+
+39. FINAL DELIVERABLE
+
+The final deliverable must be a complete, functional, integrated e-commerce application named:
+
+TECH-NARA
+
+The system must include:
+
+Customer application
+
+Responsive website
+
+Registration
+
+Login
+
+Product browsing
+
+Product searching
+
+Product filtering
+
+Shopping cart
+
+Wishlist
+
+Checkout
+
+Payments
+
+Order history
+
+Order tracking
+
+Customer dashboard
+
+Customer profile
+
+Address management
+
+Reviews
+
+Notifications
+
+Administrator application
+
+Secure administrator login
+
+Admin dashboard
+
+Analytics
+
+Product management
+
+Category management
+
+Brand management
+
+Inventory management
+
+Order management
+
+Customer management
+
+Payment management
+
+Coupon management
+
+Promotions
+
+Reviews
+
+Reports
+
+Notifications
+
+Audit logs
+
+System settings
+
+Backend
+
+ASP.NET Core Web API
+
+Authentication
+
+Authorization
+
+REST API
+
+Business logic
+
+Validation
+
+Logging
+
+Security
+
+Payment integrations
+
+Database
+
+PostgreSQL
+
+Entity Framework Core
+
+Database migrations
+
+Relational database design
+
+Seed data
+
+40. EXECUTION INSTRUCTIONS FOR THE AI DEVELOPER
+
+Before writing code:
+
+Analyze the requirements.
+
+Create a system architecture.
+
+Define the database schema.
+
+Define the API contracts.
+
+Define user permissions.
+
+Create the folder structure.
+
+Create a development roadmap.
+
+Identify security considerations.
+
+Then begin implementation.
+
+Build the project incrementally.
+
+After every phase:
+
+Explain what has been implemented.
+
+List created files.
+
+Explain how to run the application.
+
+List completed functionality.
+
+Identify remaining tasks.
+
+Test the implementation.
+
+Fix errors before moving to the next phase.
+
+Do not merely generate code snippets.
+
+Generate the actual project files and complete implementations where the development environment permits.
+
+The final system must be a genuinely functional e-commerce platform rather than a visual prototype.
+
+Project identity: TECH-NARA
+
+Frontend: React + TypeScript
+
+Backend: C# ASP.NET Core Web API
+
+Database: PostgreSQL
+
+Architecture: Modular, secure, maintainable, scalable
+
+Primary user roles: Customer and Administrator
+
+Business domain: Electronics and technology retail
+
+Primary currency: KES
+
+Brand slogan: Technology Made Accessible.
